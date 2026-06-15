@@ -1,0 +1,86 @@
+body{
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    background-color: black;
+    padding: 5px 10px;
+    gap: 30px;
+}
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #afe607;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.menu ul a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.menu a:hover {
+    color:black;
+    padding: 10px;
+    font-weight: bold;
+    background-color: #afe607;
+    border-radius: 10px;
+   
+}
+.leo {
+    height: 100vh;
+    background-image: url(./f87e440145c6e63001a485262ace28ee.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    text-align: center;
+    color: aliceblue;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+.leo span{
+    color: #afe607;
+}
+.nader{
+    color: #afe607;
+    font-size: 20px;
+}
+
+.content button{
+    border: none;
+    outline: none;
+    background-color: #afe607;
+    padding: 10px  10px;
+    font-weight: bold;
+    font-size: 10px;
+    text-transform: uppercase;
+    border-radius: 25px;
+    transition: 1s;
+  
+}
+.content button:hover{
+
+    color:white;
+    padding: 20px;
+    background-color: #14253e;
+    border-radius: 15px;
+    transition: 0.5s;
+   
+
+}
